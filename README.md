@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Development effort has moved to **[Centola](https://github.com/albertoruibal/centola)**, a Rust rewrite of Liana with
+> an improved UX. This repository is no longer actively developed.
+
 # Liana
 
 A git GUI: an interactive commit graph with **commit**, **rebase**, **cherry-pick**, and **revert**, integrated
